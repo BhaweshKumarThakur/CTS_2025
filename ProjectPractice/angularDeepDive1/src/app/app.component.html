@@ -1,0 +1,16 @@
+<div class="container" >
+  <h1>welcome Here...{{data.title}}</h1>
+  <input type="text" (keyup)="onKeyUp(titleInput.value)"
+  [value]="data.title" #titleInput>
+</div>
+
+
+<div class="courses">
+  <!-- <h1>{{coreCourse.title}}</h1> -->
+   <!-- COURSES[1] -->
+    
+<app-course-card *ngFor="let course of courses" (courseSelected)="onCourseSelected($event)" [course]="course"></app-course-card>
+<!-- <app-course-card (courseSelected)="onCourseSelected($event)" [course]="coreCourse"></app-course-card>
+<app-course-card (courseSelected)="onCourseSelected($event)" [course]="ngrxCourse"></app-course-card> -->
+
+</div>

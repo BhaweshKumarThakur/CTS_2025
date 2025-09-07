@@ -1,0 +1,14 @@
+.container{
+    width: 200px;
+    height: 100px;
+    border: 2px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.top-menu{
+    margin: 10px;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 38%;
+}

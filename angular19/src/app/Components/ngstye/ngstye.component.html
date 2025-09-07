@@ -1,0 +1,24 @@
+<div class="row">
+    <div class="col-3 p-4" [ngStyle]="{'background-color' : div1BckColor}">
+        Div 1
+    </div>
+
+    <div class="col-3 p-4" [ngStyle]="{'background-color' : isChecked == true? 'teal' : 'blue'} " >
+        Div2
+    </div>
+
+    <div class="col-3" [ngStyle]="myCss">
+        Div3
+    </div>
+</div>
+<div class="row">
+    <div class="col-3">
+        <button class="btn btn-success" (click)="addDiv1Color('green')">Green</button>
+        <button class="btn btn-danger" (click)="addDiv1Color('red')">Red</button>
+    </div>
+
+
+    <div class="col-3">
+        <input type="checkbox" [(ngModel)]="isChecked">
+    </div>
+</div>

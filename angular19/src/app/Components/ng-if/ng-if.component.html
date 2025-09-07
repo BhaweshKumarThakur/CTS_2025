@@ -1,0 +1,31 @@
+<div class="containger m-4 p-5 bg-dark text-light border">
+    <h3 class="col6 bg-light text-dark p-2">Structural Directives (ngIf)</h3>
+<div class="row" *ngIf="divVisibility">
+    <div class="col-3">
+        <div class="bg-success p-3">
+            Div 1
+        </div>
+    </div>
+</div>
+
+<div class="row pt-2">
+    <div class="col-3 text-center">
+        <button class="btn btn-danger" (click)="hide()">Hide</button>
+        <button class="btn btn-success mx-3" (click)="show()">Show</button>
+    </div>
+</div>
+
+<div class="row pt-2">
+    <h5>Hide and show scenario bassed on input</h5>
+
+    <div  class="bg-success w-50 p-3" *ngIf="num1 == num2">
+        Div2
+    </div>
+    <div class="col2 m-2">
+        <input type="text" [(ngModel)]="num1" >
+        <input type="text" [(ngModel)]="num2" >
+    </div>
+</div>
+</div>
+<br><br>
+

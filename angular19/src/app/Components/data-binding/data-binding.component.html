@@ -1,0 +1,71 @@
+
+<!DOCTYPE html >
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html><!-- <p>data-binding works!</p>
+
+<div class="containger m-4 p-5 bg-dark text-light border">
+    <h2 class="col6 bg-light text-dark p-2">One Way Data Binding</h2>
+    <p>1.Interpolation</p>
+    <h3>Name : {{name}}</h3>
+    <h3>Company : {{company}}</h3>
+    <h3>Age : {{age}}</h3>
+    <div class="col6">
+        <input type="text" id="name" [value]="name">
+    </div>
+    <div class="col6 mt-2">
+        <button class="btn btn-primary" (click)="buttonClicked()">Show event> </button>
+    </div> -->
+<!-- <select (change)="changed()" class="col6 mt-2">
+        <option value="bihar">Bihar</option>
+        <option value="nepal">Nepal</option>
+        <option value="westBengal">West Bengal</option>
+    </select>
+    <h2 class="col6 bg-light text-dark p-2 mt-3">Two Way Data Binding</h2>
+    <div class="col6">
+        Two way data binding : <input class="container" type="text" [(ngModel)]="name">
+    </div> -->
+
+    <button class=" btn btn-success" (click)="navigateToTs()">Go to ts </button> <br><br>
+<div>
+    <button class="btn btn-primary" (click)="CountryCheckIndia()">India</button>
+    <button class="btn btn-success" (click)="CountryCheckUSA()">USA</button>
+    <!-- </div> -->
+    {{isIndia}}
+</div>
+
+<br>
+<div *ngIf="isIndia === true">
+    <div>
+        <select class="col6 mt-2">
+            <option value="Bihar">Bihar</option>
+            <option value="Nepal">Nepal</option>
+            <option value="West Bengal">West Bengal</option>
+        </select>
+        City : {{selectCity}}
+    </div>
+</div>
+
+<div *ngIf="isIndia === false">
+    <div>
+        <select class="col6 mt-2">
+            <option value="Bihar">USA</option>
+            <option value="Nepal">USA</option>
+            <option value="West Bengal">West Bengal</option>
+        </select>
+        City : {{selectCity}}
+    </div>
+</div> <br>
+<div class="col-3">
+    <button class="btn btn-success" routerLink="/ngClass">Go to Home</button>
+</div>
+
+<br><br>
+<button class="btn btn-primary" (click)="clog()">Console..</button>

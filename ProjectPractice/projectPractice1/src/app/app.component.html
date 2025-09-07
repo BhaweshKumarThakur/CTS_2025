@@ -1,0 +1,126 @@
+<h1>Angular revision</h1>
+
+<!-- Render Image  on broweser 
+<img src="bg.png" alt="img" height="300px" width="300px">
+<img src="bg1.jpg" alt="img" height="300px" width="300px">
+<img src="bg2.jpg" alt="img" height="300px" width="300px">
+<img src="bg3.jpg" alt="img" height="300px" width="300px"> -->
+
+
+<!-- Boot-Strap Buttons
+<button class="btn btn-primary">Hello</button>
+<button class="btn btn-danger">Danger</button>
+<button class="btn btn-warning">Warning</button>
+<button class="btn btn-secondary">Secondary</button>
+<button class="btn btn-link">link</button> -->
+
+<!-- One Way Data Binding
+<h1>one way Data Binding...</h1>
+My Name is : {{strName}}  -->
+
+<!-- <h3>Two Way Data Binding</h3>
+Enetr the text : <input type="text" [(ngModel)]="strName"/> <br><br>
+<p>My name is : {{strName}}</p> -->
+
+<!-- <h3>Property Binding</h3>
+Enter a image name : <input type="text" [(ngModel)]="strImageName"/> <br><br>
+<img [src]="strImageName" alt="image"> -->
+<!-- <button class="btn btn-primary" (click)="buttonClicked()" >Button</button> -->
+
+<!-- 
+Parent to child communication 
+Enter a text : <input type="text" [(ngModel)]="strMessage"/> &nbsp;
+<button class="btn btn-primary" (click)="sendMessageToChild()">Send messgae to child</button>
+
+<app-child [message]="strMessageFromParentToChild"></app-child> -->
+
+
+<!-- Child to parent -->
+<!-- Enter a text : <input type="text" [(ngModel)]="strMessage"/> &nbsp;
+<button class="btn btn-primary" (click)="sendMessageToChild()">Send messgae to child</button> <br>
+<h2>Data recived from child is :{{ strMessageFromChildToParent }} </h2>
+
+<app-child [message]="strMessageFromParentToChild" (messageEvent)="receivedDataFromChild($event)"></app-child> -->
+
+
+<!-- DIRECTIVES -->
+ <!-- *ngIf -->
+ <!-- <button class="bt btn-outline-warning button_header"  (click)="displayLogin()">Login</button> &nbsp;
+ <button class="btn btn-outline-danger button_header"  (click)="displayRegistration()">Registration</button>
+ <br><br>
+
+ <div *ngIf="bLogin == true" class="loginform">
+    <h2>Login Form</h2>
+    User Id : <br>
+    <input type="text"> <br><br>
+
+    Password : <br>
+    <input type="text"> <br><br>
+
+    <button class="btn btn-primary">Login</button>
+ </div>
+
+  <div *ngIf="bLogin == false" class="loginform">
+    <h2>Registration Form</h2>
+    User Id : <br>
+    <input type="text"> <br><br>
+
+    Password : <br>
+    <input type="text"> <br><br>
+
+    Confirm Password : <br>
+    <input type="text"> <br><br>
+
+    <button class="btn btn-success">Registration</button>
+ </div> -->
+
+
+ <!-- *ngFor -->
+ <!-- <button class="btn btn-success" (click)="displayProducts()">Display Products</button> <br> <br>
+
+ <div *ngIf="bDisplayProducts == true">
+    <table class="table table-hover able-bordered">
+        <thead>
+            <th>Product Id</th>
+            <th>Product Name</th>
+            <th>Description</th>
+            <th>Cost</th>
+        </thead>
+        <tbody>
+            <tr *ngFor="let product of productsList">
+                <td>{{product.id}}</td>
+                <td> {{product.name}} </td>
+                <td> {{product.discription}} </td>
+                <td> {{product.cost}} </td>
+            </tr>
+        </tbody>
+    </table>
+ </div> -->
+
+
+ <!-- ngSwitch -->
+<!-- Enter data between 1 to 5 : <input type="text" [(ngModel)]="strData"> <br>
+<div [ngSwitch]="strData">
+    <div *ngSwitchCase="'1'">You Entered 1</div>
+    <div *ngSwitchCase="'2'">You Entered 2</div>
+    <div *ngSwitchCase="'3'">You Entered 3</div>
+    <div *ngSwitchCase="'4'">You Entered 4</div>
+    <div *ngSwitchCase="'5'">You Entered 5</div>
+    <div *ngSwitchdefault>Please enter the data between 1 to 5...</div>
+</div> -->
+
+<!-- ngClass -->
+<!-- <button class="btn btn-primary" (click)="ToggleInternetStatus()">Internet Router Switch On / Off</button> <br><br>
+<div [ngClass]="bInternetStatus? 'active' : 'inactive'">
+    Status of Internet is : {{bInternetStatus ? 'ON' : 'Switched Off'}}
+</div> -->
+
+<!-- ngStyle -->
+<!-- color : <input type="text" [(ngModel)]="strColor"> &nbsp;
+Font size : <input type="text" [(ngModel)]="strFontSize"> <br><br>
+
+<p [ngStyle]="{'color':strColor, 'fontSize':strFontSize+'px'}">This is a text..</p> -->
+
+<p [appHoverHighLight]="'green'">This is text</p>
+<p [appHoverHighLight]="'pink'">This is another text</p>
+<p [appHoverHighLight]="'Green'">This is another text</p>
