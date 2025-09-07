@@ -14,7 +14,7 @@ export class UsersComponent {
   isUserCreated = false;
   users = ['user1', 'user2']
 
-  constructor() {
+  constructor() { 
   //   setTimeout(()=>{
   //     this.allowNewUser = true;
   //   },3000)
